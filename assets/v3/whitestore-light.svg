@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 470 296" width="470" height="296" role="img" aria-label="WhiteStore — Flagship Android MD3E RuStore Client">
+  <defs>
+    <clipPath id="wclip">
+      <rect x="0" y="0" width="470" height="296" rx="32"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#wclip)">
+    <rect x="0" y="0" width="470" height="296" fill="#BCEFE0"/>
+
+    <path d="M501.87,218.00 L501.32,221.61 L499.74,225.11 L497.25,228.43 L494.11,231.51 L490.57,234.32 L486.96,236.91 L483.58,239.34 L480.68,241.71 L478.47,244.15 L477.06,246.77 L476.45,249.70 L476.58,252.99 L477.27,256.66 L478.30,260.70 L479.41,265.00 L480.30,269.43 L480.74,273.81 L480.51,277.95 L479.47,281.65 L477.57,284.77 L474.83,287.18 L471.36,288.84 L467.33,289.79 L462.94,290.12 L458.42,290.01 L453.99,289.67 L449.84,289.35 L446.10,289.31 L442.84,289.76 L440.06,290.86 L437.72,292.71 L435.71,295.31 L433.87,298.57 L432.07,302.33 L430.15,306.33 L427.99,310.30 L425.51,313.94 L422.67,316.96 L419.50,319.13 L416.04,320.29 L412.39,320.38 L408.66,319.43 L404.96,317.56 L401.39,314.99 L398.00,312.00 L394.83,308.89 L391.85,305.98 L389.01,303.54 L386.22,301.79 L383.39,300.85 L380.41,300.76 L377.19,301.46 L373.69,302.78 L369.89,304.50 L365.85,306.33 L361.64,307.98 L357.41,309.17 L353.29,309.66 L349.46,309.29 L346.06,307.95 L343.21,305.68 L340.97,302.55 L339.34,298.74 L338.25,294.48 L337.58,290.01 L337.14,285.59 L336.73,281.44 L336.13,277.75 L335.12,274.62 L333.55,272.08 L331.32,270.09 L328.41,268.56 L324.88,267.32 L320.87,266.20 L316.59,265.00 L312.31,263.56 L308.30,261.75 L304.83,259.48 L302.14,256.73 L300.39,253.53 L299.67,249.95 L299.97,246.11 L301.16,242.14 L303.07,238.18 L305.43,234.32 L307.94,230.66 L310.28,227.22 L312.19,224.00 L313.44,220.95 L313.87,218.00 L313.44,215.05 L312.19,212.00 L310.28,208.78 L307.94,205.34 L305.43,201.68 L303.07,197.82 L301.16,193.86 L299.97,189.89 L299.67,186.05 L300.39,182.47 L302.14,179.27 L304.83,176.52 L308.30,174.25 L312.31,172.44 L316.59,171.00 L320.87,169.80 L324.88,168.68 L328.41,167.44 L331.32,165.91 L333.55,163.92 L335.12,161.38 L336.13,158.25 L336.73,154.56 L337.14,150.41 L337.58,145.99 L338.25,141.52 L339.34,137.26 L340.97,133.45 L343.21,130.32 L346.06,128.05 L349.46,126.71 L353.29,126.34 L357.41,126.83 L361.64,128.02 L365.85,129.67 L369.89,131.50 L373.69,133.22 L377.19,134.54 L380.41,135.24 L383.39,135.15 L386.22,134.21 L389.01,132.46 L391.85,130.02 L394.83,127.11 L398.00,124.00 L401.39,121.01 L404.96,118.44 L408.66,116.57 L412.39,115.62 L416.04,115.71 L419.50,116.87 L422.67,119.04 L425.51,122.06 L427.99,125.70 L430.15,129.67 L432.07,133.67 L433.87,137.43 L435.71,140.69 L437.72,143.29 L440.06,145.14 L442.84,146.24 L446.10,146.69 L449.84,146.65 L453.99,146.33 L458.42,145.99 L462.94,145.88 L467.33,146.21 L471.36,147.16 L474.83,148.82 L477.57,151.23 L479.47,154.35 L480.51,158.05 L480.74,162.19 L480.30,166.57 L479.41,171.00 L478.30,175.30 L477.27,179.34 L476.58,183.01 L476.45,186.30 L477.06,189.23 L478.47,191.85 L480.68,194.29 L483.58,196.66 L486.96,199.09 L490.57,201.68 L494.11,204.49 L497.25,207.57 L499.74,210.89 L501.32,214.39 Z" fill="#0D6B59" opacity="0.13">
+      <animateTransform attributeName="transform" type="rotate" from="0 398 218" to="360 398 218" dur="60s" repeatCount="indefinite"/>
+    </path>
+    <text x="442" y="106" text-anchor="end" font-family="'Google Sans', 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="104" font-weight="800" fill="#0D6B59" opacity="0.12" letter-spacing="-4">28</text>
+
+    <text x="34" y="48" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, monospace" font-size="12" font-weight="600" fill="#00211A" opacity="0.72" letter-spacing="0.8">FLAGSHIP · KOTLIN</text>
+
+    <text x="34" y="136" font-family="'Google Sans', 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="44" font-weight="800" fill="#00211A" letter-spacing="-1.6">WhiteStore</text>
+    <text x="34" y="172" font-family="'Google Sans', 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="15.5" font-weight="500" fill="#00211A" opacity="0.82">Ad-free, lightweight RuStore client</text>
+    <text x="34" y="195" font-family="'Google Sans', 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="15.5" font-weight="500" fill="#00211A" opacity="0.82">built with Compose &amp; MD3E.</text>
+
+    <rect x="34" y="230" width="110" height="36" rx="18" fill="#0D6B59"/>
+    <text x="89" y="253" text-anchor="middle" font-family="'Google Sans', 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF">★ 28 stars</text>
+    <text x="160" y="253" font-family="'Google Sans', 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13.5" font-weight="700" fill="#00211A">open repo ↗</text>
+  </g>
+</svg>

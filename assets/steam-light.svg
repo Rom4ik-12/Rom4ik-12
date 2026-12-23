@@ -1,16 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 410 140" width="410" height="140" role="img" aria-label="Steam-M3E">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 198" width="350" height="198" role="img" aria-label="Steam-M3E — Native Steam Android client in MD3E">
   <defs>
     <clipPath id="sclip-steam">
-      <rect x="0" y="0" width="410" height="140" rx="28"/>
+      <rect x="0" y="0" width="350" height="198" rx="30"/>
     </clipPath>
   </defs>
 
   <g clip-path="url(#sclip-steam)">
-    <rect x="0" y="0" width="410" height="140" fill="#FFDAD0"/>
-    <circle cx="358" cy="112" r="52" fill="#A4492E" opacity="0.16"/><circle cx="384" cy="36" r="14" fill="#A4492E" opacity="0.22"/>
-    <text x="28" y="40" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, monospace" font-size="11.5" font-weight="600" fill="#3A1104" opacity="0.68" letter-spacing="0.7">KOTLIN · COMPOSE</text>
-    <text x="28" y="82" font-family="'Google Sans', 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="30" font-weight="800" fill="#3A1104" letter-spacing="-1">Steam-M3E</text>
-    <text x="28" y="112" font-family="'Google Sans', 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14.5" font-weight="500" fill="#3A1104" opacity="0.82">Native Steam Android client in MD3E</text>
-    <text x="380" y="112" text-anchor="end" font-family="'Google Sans', 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="17" font-weight="700" fill="#3A1104" opacity="0.78">↗</text>
+    <rect x="0" y="0" width="350" height="198" fill="#FFDAD0"/>
+    <circle cx="308" cy="164" r="64" fill="#A4492E" opacity="0.16"/>
+    <circle cx="320" cy="40" r="15" fill="#A4492E" opacity="0.24"/>
+
+    <text x="28" y="42" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, monospace" font-size="11.5" font-weight="600" fill="#3A1104" opacity="0.7" letter-spacing="0.7">KOTLIN · COMPOSE</text>
+    <text x="28" y="92" font-family="'Google Sans', 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="34" font-weight="800" fill="#3A1104" letter-spacing="-1.2">Steam-M3E</text>
+    <text x="28" y="122" font-family="'Google Sans', 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14.5" font-weight="500" fill="#3A1104" opacity="0.82">Native Steam Android client</text>
+    <text x="28" y="143" font-family="'Google Sans', 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14.5" font-weight="500" fill="#3A1104" opacity="0.82">redesigned in MD3E.</text>
+    <text x="318" y="168" text-anchor="end" font-family="'Google Sans', 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18" font-weight="700" fill="#3A1104" opacity="0.8">↗</text>
   </g>
 </svg>

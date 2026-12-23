@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 428 106" width="428" height="106" role="img" aria-label="web-md3">
+  <defs>
+    <clipPath id="mclip-webmd3">
+      <rect x="0" y="0" width="428" height="106" rx="26"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#mclip-webmd3)">
+    <rect x="0" y="0" width="428" height="106" fill="#D7E8E1"/>
+    <circle cx="28" cy="30" r="5.5" fill="#0D6B59"/>
+    <text x="42" y="34" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, monospace" font-size="11.5" font-weight="600" fill="#12211C" opacity="0.62" letter-spacing="0.6">CSS · USERSTYLES</text>
+    <text x="398" y="35" text-anchor="end" font-family="'Google Sans', 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="16" font-weight="700" fill="#12211C" opacity="0.65">↗</text>
+    <text x="24" y="64" font-family="'Google Sans', 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="22" font-weight="800" fill="#12211C" letter-spacing="-0.6">web-md3</text>
+    <text x="24" y="87" font-family="'Google Sans', 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13.5" font-weight="500" fill="#12211C" opacity="0.72">MD3E themes for Stylus, Firefox &amp; Zen</text>
+  </g>
+</svg>

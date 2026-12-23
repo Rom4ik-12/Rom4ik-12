@@ -7,7 +7,7 @@
 
 <br/>
 
-<a href="https://github.com/Rom4ik-12/WhiteStore"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v3/whitestore-dark.svg"><img src="assets/v3/whitestore-light.svg" width="53.4%" alt="WhiteStore — Ad-free RuStore client in MD3E"></picture></a>&nbsp;<a href="https://github.com/Rom4ik-12?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v3/right-stack-dark.svg"><img src="assets/v3/right-stack-light.svg" width="45%" alt="Steam-M3E and web-md3"></picture></a>
+<a href="https://github.com/Rom4ik-12/WhiteStore"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v3/whitestore-dark.svg"><img src="assets/v3/whitestore-light.svg" width="53.4%" alt="WhiteStore — Ad-free RuStore client in MD3E"></picture></a><a href="https://github.com/Rom4ik-12?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v3/right-stack-dark.svg"><img src="assets/v3/right-stack-light.svg" width="45%" alt="Steam-M3E and web-md3"></picture></a>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/v3/wave-dark.svg">
